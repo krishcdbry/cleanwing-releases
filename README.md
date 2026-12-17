@@ -4,7 +4,7 @@ Downloads and the update feed for [Cleanwing](https://cleanwing.dev), a Mac
 cleaner for people who want to see what it does before it does it. The source
 code is private; this repository holds only what you install.
 
-Current release: [v0.3.0 (beta)](https://github.com/krishcdbry/cleanwing-releases/releases/latest).
+Current release: [v0.3.1 (beta)](https://github.com/krishcdbry/cleanwing-releases/releases/latest).
 
 ## What Cleanwing does
 
@@ -12,8 +12,9 @@ Current release: [v0.3.0 (beta)](https://github.com/krishcdbry/cleanwing-release
   reports, Xcode build data, simulator runtimes, package manager caches.
 - Shows each item with why it is there and how safe it is. Nothing moves
   until you review it.
-- Moves items to a holding area for 7 days, or to the Trash, so you can put
-  them back. Held items are deleted after that, with a notice a day before.
+- Moves items to Safe Bin (7-day undo), or to the Trash, so you can restore
+  them anytime. Safe Bin items auto-delete after 7 days with a notice a day
+  before, or you can click Delete now in Logbook to free space immediately.
 - Runs a tool's own cleanup (Homebrew, Docker, rustup, pnpm, `simctl`) only
   after showing exactly what will run, and says plainly that it cannot be
   undone.
@@ -41,7 +42,7 @@ repository. Like any download, both sites see your IP address. There is no
 telemetry, no account and no system profile.
 
 Nothing installs until you say so, and never while Cleanwing is moving,
-restoring or running a tool. You can turn the daily check off in Clearances.
+restoring or running a tool. You can turn the daily check off in Permissions.
 The `cleanwing` command never connects.
 
 Both the downloads and the feed are signed with Cleanwing's own EdDSA key. The
