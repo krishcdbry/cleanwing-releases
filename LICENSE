@@ -1,0 +1,23 @@
+Cleanwing Binary Distribution License
+
+Copyright (c) 2026 Mohana Krishna Padda (https://krishcdbry.com)
+All rights reserved.
+
+This repository hosts compiled, Developer ID signed, Apple notarized releases
+and the signed Sparkle update feed for Cleanwing (https://cleanwing.dev). The
+underlying source code is private and proprietary.
+
+Permission is granted to download, install, and use the official Cleanwing
+macOS application and bundled `cleanwing` command-line tool on Apple silicon
+Macs for personal or commercial use during the public beta.
+
+You may not redistribute modified binaries, remove or tamper with code
+signatures or notices, or resell Cleanwing without prior written permission
+from the copyright holder.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHOR OR COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY
+ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
