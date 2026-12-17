@@ -4,7 +4,7 @@ Downloads and the update feed for [Cleanwing](https://cleanwing.dev), a Mac
 cleaner for people who want to see what it does before it does it. The source
 code is private; this repository holds only what you install.
 
-Current release: [v0.3.1 (beta)](https://github.com/krishcdbry/cleanwing-releases/releases/latest).
+Current release: [v0.4.0 (beta)](https://github.com/krishcdbry/cleanwing-releases/releases/latest).
 
 ## What Cleanwing does
 
