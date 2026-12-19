@@ -1,6 +1,6 @@
 # Cleanwing releases
 
-Downloads and the update feed for [Cleanwing](https://cleanwing.dev), a Mac
+Downloads and the update feed for [Cleanwing](https://cleanwing.app), a Mac
 cleaner for people who want to see what it does before it does it. The source
 code is private; this repository holds only what you install.
 
@@ -37,7 +37,7 @@ needs macOS 15 or later on Apple silicon.
 ## Updates and the network
 
 The update check is Cleanwing's one connection. Once a day the app asks
-cleanwing.dev for a newer version, sending only its name and version (for
+cleanwing.app (and cleanwing.dev on earlier builds) for a newer version, sending only its name and version (for
 example `Cleanwing/0.2.0 Sparkle/2.11.0`). Updates download from this
 repository. Like any download, both sites see your IP address. There is no
 telemetry, no account and no system profile.
